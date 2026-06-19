@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="estilos/syle.css">
+    <title>INICIO</title>
+</head>
+<body class="inicio">
+  
+  <!--codigo de barra de navegacion-->
+    <nav class="navbar bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <div class="marca">
+    <a class="navbar-brand" href="#">TECNO SHOP🛜</a>
+     </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">MENÚ</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">INICIO</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ubicacion.html">UBICACIÓN</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="videos.html">VIDEOS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ofertas.html">OFERTAS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="computadoras.html">COMPUTADORAS</a>
+          </li>
+        </ul>
+        <form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</nav>
+<br>
+<br>
+  <!--banner-->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="BANNERS/banner1.png" class="d-block w-100" alt="banner1">
+    </div>
+    <div class="carousel-item">
+      <img src="BANNERS/banner2.png" class="d-block w-100" alt="banner2">
+    </div>
+    <div class="carousel-item">
+      <img src="BANNERS/banner3.png" class="d-block w-100" alt="banner3">
+    </div>
+    <div class="carousel-item">
+      <img src="BANNERS/banner4.png" class="d-block w-100" alt="banner4">
+    </div>
+    <div class="carousel-item">
+      <img src="BANNERS/banner5.png" class="d-block w-100" alt="banner5">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!--Codigo de acordeon-->
+<br>
+<div class="titulo">
+  <center><h2><strong>Conoce los Servicios que te Ofrecemos⚒️⚒️</strong></h2></center>
+</div>
+<br>
+<div class="accordion accordion-flush container" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        <div class="leter"><strong>Catálogo de Computadoras</strong></div>
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="cuerpo">
+      <div class="accordion-body"><strong>BIENVENIDO A TECNOSHOP</strong> Donde tenemos lo mejor en productos de alta calidad y buen rendimiento, además en este lugar tu puedes mejorar tus conocimientos sobre la tecnología. Qué la tecnología no solo sea por diversión sino que impulse tus conocimientos y mejore el rendimiento que implementas en áreas de trabajo o estudio.</div>
+      <strong><a href="computadoras.html">Ver más...</a></strong>
+      <center><img src="imagenes/laptop5.jpg" style="width: 400px; height: 350px;" alt=""></center>
+    </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+      <div class="leter"><strong>Reparación y Mantenimiento de Computadoras</strong></div>
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="cuerpo">
+      <div class="accordion-body">Te apoyamos con la reparación y mantenimiento de tu equipo tecnológico, para que tengas una mejor experiencia en el mundo virtual, en aspectos visuales, de procesamiento o almacenamiento, así como los componentes fisicos más avanzados del mercado.</div>
+      <center><img src="imagenes/reparacion.jpg" alt=""></center>
+    </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        <div class="leter"><strong>Ofertas Especiales</strong></div>
+        
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="cuerpo">
+      <div class="accordion-body">En nuestra página puedes encontrar ofertas que te hacen pensar que no estas viviendo en la realidad, nuestros productos avanzados en tecnólogia tienen un precio económico que ayuda a que todo tipo de publico pueda adquirirlos. Tambipen te ofrecemos promociones en las cuales tu logras llevarte regalos por tus compras y adquisiciones.</div>
+      <center><img src="imagenes/oferta1.png" alt=""></center>
+      <div class="container">
+      <strong><a href="ofertas.html">Ver más...</a></strong></div>
+    <br>  
+    </div>
+    </div>
+  </div>
+</div>
+<br>
+<!--Productos-->
+<div class="titulo">
+  <center><h2><strong>💻💻Nuestros Mejores Productos💻💻</strong></h2></center>
+</div>
+<br>
+<div class="redireccion container">
+<div class="card" style="width: 18rem;">
+  <img src="imagenes/ubicacion.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <center><h5 class="card-title">¿Dondé puedes encontranos?</h5></center>
+    <center><p class="card-text">Visita nuestra página oficial donde presentamos las diferentes sucursales con las que cuenta está empresa.</p></center>
+    <br>
+    <center><a href="ubicacion.html" class="btn btn-primary">Ir al sitio...</a></center>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="imagenes/como.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <center><h5 class="card-title">¿Cómo reparamos sus equipos tecnólogicos?</h5></center>
+    <center><p class="card-text">Te presentamos videos en los cuales enseñamos el cómo solucionamos los problemas que tienen los equipos de tecnología, esto ayuda a mejorar tus conocimientos básicos.</p></center>
+    <br>
+    <center><a href="videos.html" class="btn btn-primary">Ir al sitio...</a></center>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="imagenes/redes.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <center><h5 class="card-title">Visita nuestras redes sociales</h5></center>
+    <center><p class="card-text">Para más información sobre nunestros productos visitanos en las diferentes redes sociales con las que contamos.</p></center>
+    <br>
+    <center><a href="#" class="btn btn-primary">Ir al sitio...</a></center>
+  </div> 
+</div>
+</div>
+<br>
+<div class="titulo">
+  <h2><center><strong>Forma parte de nuestros clientes frecuentes👤👤</strong></center></h2>
+</div>
+<br>
+<!--forms-->
+<div class="form container">
+  <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label"><strong>Correo Electrónico</strong></label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">No te olvides escribirlo bien...</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label"><strong>Número de Identificación Personal</strong></label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <a href="Normas y Condiciones->">Normas y Condiciones-></a>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Estás de acuerdo con las condiciones de la página</label>
+  </div>
+  <button type="submit" class="btn btn-primary">Enviar></button>
+</form>
+</div>
+<br>
+<!-- Pie de página -->
+<footer class="footer">
+    <div class="container text-center">
+        <p>&copy; 2026 TECNO SHOP | Todos los derechos reservados</p>
+        <p>📍 Guatemala | 📞 1234-5678 | ✉️ tecnoshop@gmail.com</p>
+    </div>
+</footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>

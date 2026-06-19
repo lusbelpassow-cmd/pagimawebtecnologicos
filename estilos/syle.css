@@ -1,0 +1,108 @@
+.inicio{
+    background-color: #d3d3d3;
+}
+.redireccion{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.titulo{
+    color: black;
+}
+.videos{
+    background-color: #d3d3d3;
+}
+.container-fluid{
+    background-color: rgb(13, 34, 103);
+}
+.marca a{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+.titulo{
+    font-family: 'Times New Roman', Times, serif;
+}
+.accordion-button {
+    background-color: blue;
+}
+.cuerpo{
+    background-color: rgb(108, 199, 199);
+}
+.card{
+    background-color: rgb(128, 175, 214);
+    border-color: blue;
+    border-radius: 5%;
+}
+.oferta{
+    background-color: #d3d3d3;
+}
+body {
+    background-color: #d3d3d3;
+}
+.productos {
+    margin-top: 100px;
+}
+.tarjeta-producto {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+.tarjeta-producto:hover {
+    transform: scale(1.03);
+}
+.card-img-top {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background-color: white;
+}
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+.card-text {
+    color: #555;
+}
+h4 {
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+.btn {
+    width: 100%;
+}
+.ubicacion {
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+.tarjeta-sucursal {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 15px;
+}
+.tarjeta-sucursal iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+.footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+.footer p {
+    margin: 5px 0;
+}
+.form-control{
+    border-color: blue;
+    border-radius: 10%;
+}
+.leter{
+    color: black;
+}
+.text{
+    color: black;
+}
